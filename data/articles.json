@@ -9312,5 +9312,26 @@
     "analogy": "IPOは、これまで限られた投資家だけが所有していた会社を、一般の投資家も購入できるようにする「家の売却」のようなものです。会社という『家』の所有権の一部を小分けにして、多くの人に販売することで、大きな資金を集める手段です。",
     "category": "企業ニュース",
     "summarized": true
+  },
+  "anthropic:anthropic-prices-initial-public-offering": {
+    "source": "anthropic",
+    "slug": "anthropic-prices-initial-public-offering",
+    "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+    "title_original": "Anthropic prices initial public offering",
+    "title_ja": "Anthropic、新規株式公開を実施 1株83ドルで価格設定",
+    "description": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+    "published": "2026-11-18",
+    "lastmod": "2026-11-18T23:26:25.522Z",
+    "summary": "AI企業のAnthropicが2026年11月18日に新規株式公開（IPO）を実施しました。1株あたり83ドルで、約9億8000万株を発行します。このうち約9億5600万株がAnthropc自身による売却で、残りは既存株主による売却です。株式は11月19日からナスダック市場で「ANT」という記号で取引開始予定です。大手証券会社のゴールドマン・サックスとモルガン・スタンレーが引受会社として関わっています。これはAnthropicが公開企業への道を歩み始める重要なマイルストーンであり、AI業界における成長企業の資金調達の重要な動きです。",
+    "points": [
+      "1株83ドルの価格設定で約9億8000万株を発行するIPOを実施",
+      "2026年11月19日にナスダック市場で取引開始予定（シンボル：ANT）",
+      "ゴールドマン・サックスとモルガン・スタンレーが引受会社として関与",
+      "引受会社に追加で1億4700万株を購入できるオプション権を付与",
+      "11月20日にIPO完了予定、各種規制条件の確認が必要"
+    ],
+    "analogy": "IPOは、個人経営のお店が株式会社になって、一般投資家に株を買ってもらうようなものです。Anthropicもこれまで大手企業や投資家から資金を集めていましたが、今回は誰でも株式市場を通じて会社の一部を所有できるようになったということです。",
+    "category": "企業ニュース",
+    "summarized": true
   }
 }
