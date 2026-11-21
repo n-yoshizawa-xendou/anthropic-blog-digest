@@ -9333,5 +9333,25 @@
     "analogy": "IPOは、個人経営のお店が株式会社になって、一般投資家に株を買ってもらうようなものです。Anthropicもこれまで大手企業や投資家から資金を集めていましたが、今回は誰でも株式市場を通じて会社の一部を所有できるようになったということです。",
     "category": "企業ニュース",
     "summarized": true
+  },
+  "anthropic:ipo-close": {
+    "source": "anthropic",
+    "slug": "ipo-close",
+    "url": "https://www.anthropic.com/news/ipo-close",
+    "title_original": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+    "title_ja": "Anthropic、過去最大規模の新規上場を完了～約12兆円を調達",
+    "description": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
+    "published": "2026-11-20",
+    "lastmod": "2026-11-20T12:41:01.161Z",
+    "summary": "AI企業のAnthropicが2026年11月に新規上場を完了しました。112億7000万株を1株83ドルで売却し、約93億5000万ドル（約1兆3000億円）を調達しました。さらに、マイクロソフトやGoogle、NVIDIAなど大手テクノロジー企業から非公開で約26億ドル（約3600億円）を追加調達し、合計で約119億5000万ドル（約1兆7000億円）以上の資金を集めました。同社の株式はナスダック市場で「ANT」というティッカーシンボルで取引が開始され、企業価値は約965億ドル（約13兆5000億円）に達しました。ゴールドマン・サックスとモルガン・スタンレーが主幹事を務めました。",
+    "points": [
+      "約119億ドル超の大規模資金調達により、テクノロジー業界史上最大級のIPO（新規上場）を実現",
+      "マイクロソフト、Google、NVIDIA等の大手企業が投資家として参加し、AI産業への関心の高さを示唆",
+      "企業価値965億ドルでの上場であり、AI企業として最高水準の評価を獲得",
+      "2024年に65億ドルのシリーズH資金調達に続く、急速な成長を続けている"
+    ],
+    "analogy": "Anthropicの上場は、小さなスタートアップが大きく成長して、ついに証券取引所という大きな舞台に登場するようなもの。これまで個別の投資家から応援を受けていた企業が、今後は世界中の投資家に株式を公開して支援を受けることになります。同時に、マイクロソフトやGoogleといった大手企業も一緒に応援することで、『このAI企業は本当に有望だ』というお墨付きを与えているようなものです。",
+    "category": "企業ニュース",
+    "summarized": true
   }
 }
