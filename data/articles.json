@@ -9353,5 +9353,25 @@
     "analogy": "Anthropicの上場は、小さなスタートアップが大きく成長して、ついに証券取引所という大きな舞台に登場するようなもの。これまで個別の投資家から応援を受けていた企業が、今後は世界中の投資家に株式を公開して支援を受けることになります。同時に、マイクロソフトやGoogleといった大手企業も一緒に応援することで、『このAI企業は本当に有望だ』というお墨付きを与えているようなものです。",
     "category": "企業ニュース",
     "summarized": true
+  },
+  "anthropic:joint-statement-post-quantum-cryptography": {
+    "source": "anthropic",
+    "slug": "joint-statement-post-quantum-cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "title_original": "Joint statement on transition to post-quantum cryptography",
+    "title_ja": "ポスト量子暗号への移行に関する共同声明",
+    "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+    "published": "2026-12-02",
+    "lastmod": "2026-12-03T23:14:46.823Z",
+    "summary": "AnthropicはAmazon、Apple、Google、Microsoft、OpenAIなど大手テクノロジー企業と共同で、政府の推奨に従い、次世代の暗号技術（ポスト量子暗号）への移行を急速に進めるべきだとの声明を発表しました。これは、将来登場するかもしれない強力な量子コンピュータから、現在のインターネット通信を守るための重要な取り組みです。複数の企業が協力して、組織や政府がこの変更を実装するのを支援する予定です。",
+    "points": [
+      "米国政府が推奨する新しい暗号化方式（NIST標準）への移行を支持している",
+      "複数の大手テクノロジー企業が協力して、より安全なインターネット通信環境の実現を目指している",
+      "量子コンピュータの脅威に備え、できるだけ早い移行を促している",
+      "組織や政府が新しい暗号技術を導入する際の支援を行う予定"
+    ],
+    "analogy": "現在のセキュリティシステムを、昔の南京錠に例えるなら、強力な将来のコンピュータはそれを簡単に壊してしまう可能性があります。ポスト量子暗号への移行は、より強固な金庫（新しい暗号化方式）に切り替えて、将来の脅威からデータを守ることと同じです。",
+    "category": "セキュリティ・パートナーシップ",
+    "summarized": true
   }
 }
