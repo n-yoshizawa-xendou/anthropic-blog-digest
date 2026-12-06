@@ -9373,5 +9373,26 @@
     "analogy": "現在のセキュリティシステムを、昔の南京錠に例えるなら、強力な将来のコンピュータはそれを簡単に壊してしまう可能性があります。ポスト量子暗号への移行は、より強固な金庫（新しい暗号化方式）に切り替えて、将来の脅威からデータを守ることと同じです。",
     "category": "セキュリティ・パートナーシップ",
     "summarized": true
+  },
+  "anthropic:joint-statement-cryptography": {
+    "source": "anthropic",
+    "slug": "joint-statement-cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "title_original": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "title_ja": "AnthropicとOpenAIが暗号技術の脆弱性発見について共同声明を発表",
+    "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+    "published": "2026-12-05",
+    "lastmod": "2026-12-05T19:47:04.749Z",
+    "summary": "AnthropicとOpenAIの研究者たちが、インターネットを保護する暗号化技術に脆弱性を発見しました。この問題は数学的な基礎にあり、昔から存在していたものです。ただし、すぐに一般ユーザーに危害を加えることはなく、政府の新しい暗号化基準にも影響しません。両社は速やかに米国政府に報告し、対策について協議してきました。今後、より安全な新しい暗号化技術への移行を2027年前半までに急速に進める計画です。AIが急速に進歩する中で、このような脆弱性を早期に発見することで、防御側が対策する時間を確保できます。両社は発見方法の詳細は公開せず、最も高性能なモデルのセキュリティを強化し、暗号攻撃の開発を防ぐための対策を施しています。",
+    "points": [
+      "AnthropicとOpenAIが新しいAIモデルテスト中に暗号化技術の数学的脆弱性を発見",
+      "この脆弱性は昔から存在し、現在すぐには危険ではないが、政府と協力して対策を進行中",
+      "2027年前半までに、より安全な新型暗号化技術への移行を加速させる予定",
+      "早期の脆弱性発見は防御側に対策時間をもたらすセキュリティ業界の重要な慣行",
+      "両社は詳細な発見方法の公開を制限し、セキュリティ強化措置を実施中"
+    ],
+    "analogy": "これは家の鍵の仕組みに昔からある欠陥を見つけるようなもの。鍵メーカー（Anthropic と OpenAI）が欠陥を発見したら、すぐに家の所有者（政府）に報告し、新しい鍵（新型暗号化技術）に切り替える時間を確保します。欠陥の詳細をすべて公開しないことで、悪い人が利用する前に対策できるようにするわけです。",
+    "category": "セキュリティ・安全性",
+    "summarized": true
   }
 }
