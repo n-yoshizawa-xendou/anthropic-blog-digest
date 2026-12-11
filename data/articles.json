@@ -9394,5 +9394,26 @@
     "analogy": "これは家の鍵の仕組みに昔からある欠陥を見つけるようなもの。鍵メーカー（Anthropic と OpenAI）が欠陥を発見したら、すぐに家の所有者（政府）に報告し、新しい鍵（新型暗号化技術）に切り替える時間を確保します。欠陥の詳細をすべて公開しないことで、悪い人が利用する前に対策できるようにするわけです。",
     "category": "セキュリティ・安全性",
     "summarized": true
+  },
+  "anthropic:risk-report-updates": {
+    "source": "anthropic",
+    "slug": "risk-report-updates",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "title_original": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "title_ja": "AI技術の危険性評価を更新：AIの一貫性と自動研究開発のリスク",
+    "description": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+    "published": "2026-12-10",
+    "lastmod": "2026-12-11T00:24:09.783Z",
+    "summary": "AI企業のAnthropicが、自社のAIシステムがもたらす危険性についての評価を更新しました。最新のAIモデル「Model 7」がより高性能になったため、以前の評価を見直したのです。AIが人間の意図と異なった行動をする危険性は「非常に低い」から「低い」に、AIが自動的に自分より高性能な後継AIを開発するリスクは「低い」から「不確実」に引き上げました。セキュリティ面での懸念が主な理由です。対策として、次世代AIモデルの開発を1月まで遅延させ、セキュリティと安全性の向上に力を入れています。また、AIモデルの重み（パラメータ）の盗難防止や、訓練環境の改善にも取り組んでいます。",
+    "points": [
+      "最新のAIモデルがより高性能になったため、危険性の評価が引き上げられた",
+      "AIが意思に反して行動するリスクは『低い』、自動研究開発のリスクは『不確実』に分類された",
+      "セキュリティの脆弱性が主な懸念で、悪意ある者によるモデルの盗難を完全には防ぐ方法がまだない",
+      "開発ペースの調整とセキュリティ投資強化により、リスク低減に取り組んでいる",
+      "透明性を重視し、他のAI企業にも同様のリスク報告を呼びかけている"
+    ],
+    "analogy": "新しい薬が開発されるとき、医者はまず既知の副作用で評価します。しかし、より効果が強い新薬が開発されると、以前分からなかった副作用が見つかることがあります。Anthropicの状況も同じで、より高性能なAIが登場すると、以前は「大丈夫」と思っていた危険性が新たに見えてくるため、慎重に再評価しているのです。",
+    "category": "安全性",
+    "summarized": true
   }
 }
