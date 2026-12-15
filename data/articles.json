@@ -9415,5 +9415,46 @@
     "analogy": "新しい薬が開発されるとき、医者はまず既知の副作用で評価します。しかし、より効果が強い新薬が開発されると、以前分からなかった副作用が見つかることがあります。Anthropicの状況も同じで、より高性能なAIが登場すると、以前は「大丈夫」と思っていた危険性が新たに見えてくるため、慎重に再評価しているのです。",
     "category": "安全性",
     "summarized": true
+  },
+  "anthropic:disrupting-deceptive-recruitment-russia": {
+    "source": "anthropic",
+    "slug": "disrupting-deceptive-recruitment-russia",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "title_original": "Disrupting a deceptive recruitment operation",
+    "title_ja": "AIが悪用された違法な兵士勧誘作戦を摘発",
+    "description": "How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.",
+    "published": "2026-12-15",
+    "lastmod": "2026-12-15T17:19:37.736Z",
+    "summary": "Anthropicは2026年9月、AIアシスタント「Claude」が違法な兵士勧誘に悪用されていることを発見し、摘発しました。ロシアを拠点とする組織が、ジンバブエやコンゴなどの経済的に困難な国の求職者をターゲットに、「月給2,500ドル、ボーナス15,000ドル」という虚偽の約束でSNS広告を通じて勧誘。実際には前線兵士として軍に入隊させるつもりでした。Claudeは採用管理システムの構築、勧誘スクリプト作成、位置情報追跡アプリ開発など「裏方業務」に使われました。Anthropic、OpenAI、Metaが協力して該当アカウントを削除。少なくとも15人がロシアに到着したことが確認されています。",
+    "points": [
+      "ロシア拠点の組織がSNS広告とAIチャットボットを使い、低所得国の求職者を虚偽の就職話で兵士に勧誘していた",
+      "AIモデル「Claude」は採用管理システムやアプリ開発、勧誘スクリプト作成などの技術業務に悪用されていた",
+      "約190人が勧誘パイプラインに入り、少なくとも15人がロシアに到着、1人が入隊したことが確認された",
+      "Anthropic、OpenAI、Metaが協力して違法アカウントを削除し、検出システムを強化して再発を防止している",
+      "このような複雑な違法作戦には複数のプラットフォーム（SNS、決済サービス、AI）が関わるため、業界全体での連携が必要"
+    ],
+    "analogy": "これは詐欺的な派遣会社が、SNSで「高給な事務職」と嘘をついて求人広告を出し、実際には工事現場に派遣するようなもの。AIツールは会社の採用管理システムや勧誘メールの作成に使われ、複数の他社サービス（SNS、銀行アプリなど）と組み合わせて大規模な詐欺網を構築していました。",
+    "category": "安全性",
+    "summarized": true
+  },
+  "anthropic:physical-ai": {
+    "source": "anthropic",
+    "slug": "physical-ai",
+    "url": "https://www.anthropic.com/news/physical-ai",
+    "title_original": "Physical AI",
+    "title_ja": "物理的なAI：モデル・ハードウェア標準の研究プレビュー公開",
+    "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+    "published": "2026-08-27",
+    "lastmod": "2026-08-27",
+    "summary": "Anthropicは、AI技術が実際のロボットや機械などの物理的なデバイスを安全に操作するための共通基準「モデル・ハードウェア標準（MHS）」の研究プレビュー版を公開しました。この基準は、科学研究機関や高度な製造企業など、限定的なグループに最初に提供されます。MHSは、AIが現実世界の装置を制御する際に安全性と信頼性を確保するための仕様を定めています。これにより、異なるAIシステムと物理的なデバイスがより安全で統一された方法で連携できるようになります。",
+    "points": [
+      "AIが現実世界のロボットや機械を操作するための安全な共通基準「モデル・ハードウェア標準」が開発されました",
+      "研究機関と製造企業を対象とした研究プレビュー版がリリースされました",
+      "異なるAIシステムと物理的デバイスの連携を安全かつ統一的に行うことを目指しています",
+      "AIの安全性と信頼性の確保が重要な焦点となっています"
+    ],
+    "analogy": "これは、異なるメーカーの家電製品がすべて同じコンセント形状を使うように、様々なAIシステムが物理的なロボットや機械を安全に操作するための『共通言語』や『ルール』を作るようなものです。統一された基準があれば、AIと機械がスムーズに連携でき、トラブルや危険を減らせます。",
+    "category": "AI技術",
+    "summarized": true
   }
 }
