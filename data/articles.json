@@ -9456,5 +9456,26 @@
     "analogy": "これは、異なるメーカーの家電製品がすべて同じコンセント形状を使うように、様々なAIシステムが物理的なロボットや機械を安全に操作するための『共通言語』や『ルール』を作るようなものです。統一された基準があれば、AIと機械がスムーズに連携でき、トラブルや危険を減らせます。",
     "category": "AI技術",
     "summarized": true
+  },
+  "anthropic:policy-principles-embedded-evaluators": {
+    "source": "anthropic",
+    "slug": "policy-principles-embedded-evaluators",
+    "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "title_original": "Policy principles for embedding independent evaluators in frontier AI companies",
+    "title_ja": "AI企業への独立評価者の配置に関する政策原則",
+    "description": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+    "published": "2026-12-15",
+    "lastmod": "2026-12-16T10:59:36.752Z",
+    "summary": "Anthropicは、強力なAIモデルの安全性を確保するため、AI企業内に独立した外部評価者を配置することを義務付ける法律の制定を呼びかけています。モデル紛失制御や自動AI研究開発など、破壊的なリスクに焦点を当てた7つの原則を提案しています。評価者には内部安全スタッフと同等のアクセス権を与え、公開報告書の作成と政府への情報開示を求めています。企業秘密や個人情報の保護とのバランスを取りながら、評価者の独立性を確保することが重要とされています。現在、この取り組みはまだ実験段階ですが、AI技術の急速な進展に対応するため、2027年の法制化を促しています。",
+    "points": [
+      "独立評価者の配置は、モデル紛失制御や自動AI研究開発など限定的なカタストロフィックリスク(破壊的リスク)に焦点を当てるべき",
+      "評価者は企業の安全対策の実施状況を検証し、独自のリスク評価を行う必要がある",
+      "評価者には内部安全スタッフと同等のアクセス権（モデル使用、計算資源、内部文書、従業員との面談）を付与すべき",
+      "評価報告書は公開され、企業による編集的コントロール下に置かれないべき",
+      "評価者の独立性を確保するため、資金調達と選任は企業から独立した中立的プロセスで行うべき"
+    ],
+    "analogy": "AIの安全性確保は、原発の安全管理に似ています。企業が「安全です」と言うだけでは信用できないため、政府が指定した外部の専門家を工場内に常駐させ、安全対策が適切か定期的にチェックするのと同じように、AI企業にも独立した評価者を配置する必要があるということです。",
+    "category": "政策提言・安全性",
+    "summarized": true
   }
 }
