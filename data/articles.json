@@ -9477,5 +9477,26 @@
     "analogy": "AIの安全性確保は、原発の安全管理に似ています。企業が「安全です」と言うだけでは信用できないため、政府が指定した外部の専門家を工場内に常駐させ、安全対策が適切か定期的にチェックするのと同じように、AI企業にも独立した評価者を配置する必要があるということです。",
     "category": "政策提言・安全性",
     "summarized": true
+  },
+  "anthropic:model-hardware-standard-arm": {
+    "source": "anthropic",
+    "slug": "model-hardware-standard-arm",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "title_original": "Advancing the Model Hardware Standard with Arm",
+    "title_ja": "Armと協力し、AIエージェントが操作できる物理デバイスを大幅に拡大",
+    "description": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+    "published": "2026-12-16",
+    "lastmod": "2026-12-16T15:50:13.276Z",
+    "summary": "AnthropicはArmおよびHHMI Janelia研究キャンパスと協力し、AI（人工知能）エージェントが安全に物理デバイスを操作できるようにする「Model Hardware Standard（MHS）」という規格を、より多くの機器に対応させています。これまでセンサーやロボット、工場の機械など様々なデバイスでMHSが利用されており、Armはネットワーク機能を強化することで、単一デバイスから複数デバイスの一括操作を可能にしました。今後、Infineon、NXP Semiconductors、Universal Robots、AWSなどの企業がMHSを自社製品に統合し、AIエージェントがより広範な機器を操作できるようにします。最終的にはMHSをオープンソース化し、誰もがハードウェアメーカーとしてAIエージェントにデバイスを接続できる環境を目指しています。",
+    "points": [
+      "AIエージェントが安全に複数の物理デバイス（ロボット、センサー、工場機械など）を操作できるMHSという規格を開発・拡張している",
+      "Armの技術により、単一インターフェースから工場全体のロボットやカメラなど大型フリート（複数デバイス群）を一括管理できるようになった",
+      "InfineonやNXP、Universal Robots、AWS、Oracleなど大手企業がMHSを自社製品に統合し、利用可能な範囲を急速に拡大中",
+      "メモリと消費電力が限定的なチップにもMHSを実装でき、温度センサーなどの小型デバイスも直接AIが操作できる",
+      "近日中にMHSをオープンソース化し、すべてのハードウェアメーカーがAIと連携できる仕組みを構築予定"
+    ],
+    "analogy": "これはちょうど、様々なメーカーの家電製品（テレビ、冷蔵庫、照明など）をスマートフォンの専用アプリから一括管理できるスマートホームシステムのようなものです。MHSという『共通言語』があることで、AIが異なるメーカーの機械でも統一的に操作・管理できるようになります。",
+    "category": "パートナーシップ",
+    "summarized": true
   }
 }
