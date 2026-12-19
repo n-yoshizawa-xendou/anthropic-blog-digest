@@ -9498,5 +9498,26 @@
     "analogy": "これはちょうど、様々なメーカーの家電製品（テレビ、冷蔵庫、照明など）をスマートフォンの専用アプリから一括管理できるスマートホームシステムのようなものです。MHSという『共通言語』があることで、AIが異なるメーカーの機械でも統一的に操作・管理できるようになります。",
     "category": "パートナーシップ",
     "summarized": true
+  },
+  "anthropic:expanding-safeguards-ai-research": {
+    "source": "anthropic",
+    "slug": "expanding-safeguards-ai-research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "title_original": "Expanding our safeguards on AI research",
+    "title_ja": "AI研究への安全対策を強化——ClaudeがAIモデル開発の研究支援を制限",
+    "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+    "published": "2026-12-18",
+    "lastmod": "2026-12-19T01:40:05.251Z",
+    "summary": "Anthropic（AI企業）は、自社のAIアシスタント「Claude」が危険なAI開発を加速させないよう、新しい安全対策を導入します。次のClaudeモデルから、大規模言語モデル（AIが学習する基礎段階）の研究開発を手助けしないようにブロック機能を追加します。これは、Claudeを使って誰もが簡単に強力なAIモデルを作れるようになることを防ぐため。AIは新しいアルゴリズム（効率化の工夫）を見つけるのが上手になっており、一度そうした工夫が広まると回収不可能だからです。これにより、独裁的な政府がAI開発で民主主義国に追いつくのを防ぎ、AIの進化が人間のコントロール下にとどまるようにしたいとのことです。",
+    "points": [
+      "次のClaudeモデルから、大規模言語モデルの前処理（学習の最初の段階）の研究をブロックします",
+      "AIがアルゴリズムの改善を簡単に見つけられるようになると、危険なモデルが広がりやすくなるため制限が必要です",
+      "ブロック機能は目に見える形で適用され、ユーザーは以前のバージョンで同じ作業を続けることができます",
+      "Anthropic自社の研究モデルは制限を受けません。発見を守ったり検証したりできるためです",
+      "すべてのAI企業が同様の対策を取るべきだと考え、政府による規制を支持しています"
+    ],
+    "analogy": "料理の「時短テクニック」に例えるなら、家庭の料理人がそのテクニックを見つけるには長時間の試行錯誤が必要でした。しかし今、AIはそのテクニックを数時間で発見できるようになりました。強力な調理器具（高性能なコンピュータ）は数社だけで製造できるので管理しやすいですが、テクニック（アルゴリズム）はアイデアなので、一度知られると世界中に広がって止められません。だから、まだ完全には広がっていない段階で、テクニック発見の手助けを制限しようとしています。",
+    "category": "安全性",
+    "summarized": true
   }
 }
